@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Coin</title>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <div>
+          <p class="eyebrow">Stellar Testnet dApp</p>
+          <h1>Campus Coin</h1>
+          <p class="subtitle">Earn, transfer, and redeem campus reward points on Soroban.</p>
+        </div>
+        <button id="connect-wallet">Connect Freighter</button>
+      </header>
+
+      <section class="panel status">
+        <div>
+          <span>Wallet</span>
+          <strong id="wallet-address">Not connected</strong>
+        </div>
+        <div>
+          <span>Contract ID</span>
+          <strong id="contract-id-label">Set in src/main.js</strong>
+        </div>
+      </section>
+
+      <main class="grid">
+        <section class="card">
+          <h2>Check Balance</h2>
+          <input id="balance-address" placeholder="Student address, or leave empty for your wallet" />
+          <button id="check-balance">Check</button>
+          <p id="balance-result" class="result">Balance will appear here.</p>
+        </section>
+
+        <section class="card">
+          <h2>Admin Mint</h2>
+          <input id="mint-to" placeholder="Student address" />
+          <input id="mint-amount" type="number" placeholder="Amount" />
+          <button id="mint">Mint CAMP</button>
+        </section>
+
+        <section class="card">
+          <h2>Transfer</h2>
+          <input id="transfer-to" placeholder="Recipient address" />
+          <input id="transfer-amount" type="number" placeholder="Amount" />
+          <button id="transfer">Send CAMP</button>
+        </section>
+
+        <section class="card">
+          <h2>Redeem Reward</h2>
+          <input id="redeem-amount" type="number" placeholder="Amount" />
+          <input id="redeem-reward" placeholder="Reward name, e.g. Canteen Voucher" />
+          <button id="redeem">Redeem</button>
+        </section>
+      </main>
+
+      <section class="panel">
+        <h2>Transaction Status</h2>
+        <pre id="tx-status">No transaction yet.</pre>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
